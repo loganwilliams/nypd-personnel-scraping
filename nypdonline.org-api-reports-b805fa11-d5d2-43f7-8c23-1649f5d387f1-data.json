@@ -20826,31 +20826,6 @@
   },
   {
     "filterKey": "@TAXID",
-    "filterRowValue": "942801",
-    "columns": [
-      {
-        "columnTemplate": "ALI, MOHAMMAD                                                                                           ",
-        "value": "ALI, MOHAMMAD                                                                                           "
-      },
-      {
-        "value": "DETECTIVE 2ND GRADE"
-      },
-      {
-        "value": "7519    "
-      },
-      {
-        "value": "7/10/2006 12:00:00 AM"
-      },
-      {
-        "value": "52"
-      },
-      {
-        "value": "0"
-      }
-    ]
-  },
-  {
-    "filterKey": "@TAXID",
     "filterRowValue": "949986",
     "columns": [
       {
@@ -20893,6 +20868,31 @@
       },
       {
         "value": "66"
+      },
+      {
+        "value": "0"
+      }
+    ]
+  },
+  {
+    "filterKey": "@TAXID",
+    "filterRowValue": "942801",
+    "columns": [
+      {
+        "columnTemplate": "ALI, MOHAMMAD                                                                                           ",
+        "value": "ALI, MOHAMMAD                                                                                           "
+      },
+      {
+        "value": "DETECTIVE 2ND GRADE"
+      },
+      {
+        "value": "7519    "
+      },
+      {
+        "value": "7/10/2006 12:00:00 AM"
+      },
+      {
+        "value": "52"
       },
       {
         "value": "0"
@@ -34626,31 +34626,6 @@
   },
   {
     "filterKey": "@TAXID",
-    "filterRowValue": "941349",
-    "columns": [
-      {
-        "columnTemplate": "ANGELONE, JOSEPH J                                                                                      ",
-        "value": "ANGELONE, JOSEPH J                                                                                      "
-      },
-      {
-        "value": "SERGEANT"
-      },
-      {
-        "value": "718     "
-      },
-      {
-        "value": "7/10/2006 12:00:00 AM"
-      },
-      {
-        "value": "121"
-      },
-      {
-        "value": "0"
-      }
-    ]
-  },
-  {
-    "filterKey": "@TAXID",
     "filterRowValue": "963376",
     "columns": [
       {
@@ -34671,6 +34646,31 @@
       },
       {
         "value": "40"
+      }
+    ]
+  },
+  {
+    "filterKey": "@TAXID",
+    "filterRowValue": "941349",
+    "columns": [
+      {
+        "columnTemplate": "ANGELONE, JOSEPH J                                                                                      ",
+        "value": "ANGELONE, JOSEPH J                                                                                      "
+      },
+      {
+        "value": "SERGEANT"
+      },
+      {
+        "value": "718     "
+      },
+      {
+        "value": "7/10/2006 12:00:00 AM"
+      },
+      {
+        "value": "121"
+      },
+      {
+        "value": "0"
       }
     ]
   },
@@ -44351,31 +44351,6 @@
   },
   {
     "filterKey": "@TAXID",
-    "filterRowValue": "941367",
-    "columns": [
-      {
-        "columnTemplate": "ASHRAF, MUHAMMAD J                                                                                      ",
-        "value": "ASHRAF, MUHAMMAD J                                                                                      "
-      },
-      {
-        "value": "INSPECTOR"
-      },
-      {
-        "value": " "
-      },
-      {
-        "value": "7/10/2006 12:00:00 AM"
-      },
-      {
-        "value": "421"
-      },
-      {
-        "value": "11"
-      }
-    ]
-  },
-  {
-    "filterKey": "@TAXID",
     "filterRowValue": "956398",
     "columns": [
       {
@@ -44396,6 +44371,31 @@
       },
       {
         "value": "1"
+      }
+    ]
+  },
+  {
+    "filterKey": "@TAXID",
+    "filterRowValue": "941367",
+    "columns": [
+      {
+        "columnTemplate": "ASHRAF, MUHAMMAD J                                                                                      ",
+        "value": "ASHRAF, MUHAMMAD J                                                                                      "
+      },
+      {
+        "value": "INSPECTOR"
+      },
+      {
+        "value": " "
+      },
+      {
+        "value": "7/10/2006 12:00:00 AM"
+      },
+      {
+        "value": "421"
+      },
+      {
+        "value": "11"
       }
     ]
   },
@@ -115626,31 +115626,6 @@
   },
   {
     "filterKey": "@TAXID",
-    "filterRowValue": "963894",
-    "columns": [
-      {
-        "columnTemplate": "CANCEL, JONATHAN                                                                                        ",
-        "value": "CANCEL, JONATHAN                                                                                        "
-      },
-      {
-        "value": "DETECTIVE 3RD GRADE"
-      },
-      {
-        "value": "5798    "
-      },
-      {
-        "value": "7/5/2017 12:00:00 AM"
-      },
-      {
-        "value": "92"
-      },
-      {
-        "value": "5"
-      }
-    ]
-  },
-  {
-    "filterKey": "@TAXID",
     "filterRowValue": "966491",
     "columns": [
       {
@@ -115671,6 +115646,31 @@
       },
       {
         "value": "17"
+      }
+    ]
+  },
+  {
+    "filterKey": "@TAXID",
+    "filterRowValue": "963894",
+    "columns": [
+      {
+        "columnTemplate": "CANCEL, JONATHAN                                                                                        ",
+        "value": "CANCEL, JONATHAN                                                                                        "
+      },
+      {
+        "value": "DETECTIVE 3RD GRADE"
+      },
+      {
+        "value": "5798    "
+      },
+      {
+        "value": "7/5/2017 12:00:00 AM"
+      },
+      {
+        "value": "92"
+      },
+      {
+        "value": "5"
       }
     ]
   },
@@ -130051,31 +130051,6 @@
   },
   {
     "filterKey": "@TAXID",
-    "filterRowValue": "963908",
-    "columns": [
-      {
-        "columnTemplate": "CATANIA, ANTHONY J                                                                                      ",
-        "value": "CATANIA, ANTHONY J                                                                                      "
-      },
-      {
-        "value": "DETECTIVE 3RD GRADE"
-      },
-      {
-        "value": "1102    "
-      },
-      {
-        "value": "7/5/2017 12:00:00 AM"
-      },
-      {
-        "value": "285"
-      },
-      {
-        "value": "13"
-      }
-    ]
-  },
-  {
-    "filterKey": "@TAXID",
     "filterRowValue": "945568",
     "columns": [
       {
@@ -130096,6 +130071,31 @@
       },
       {
         "value": "11"
+      }
+    ]
+  },
+  {
+    "filterKey": "@TAXID",
+    "filterRowValue": "963908",
+    "columns": [
+      {
+        "columnTemplate": "CATANIA, ANTHONY J                                                                                      ",
+        "value": "CATANIA, ANTHONY J                                                                                      "
+      },
+      {
+        "value": "DETECTIVE 3RD GRADE"
+      },
+      {
+        "value": "1102    "
+      },
+      {
+        "value": "7/5/2017 12:00:00 AM"
+      },
+      {
+        "value": "285"
+      },
+      {
+        "value": "13"
       }
     ]
   },
@@ -136051,31 +136051,6 @@
   },
   {
     "filterKey": "@TAXID",
-    "filterRowValue": "960355",
-    "columns": [
-      {
-        "columnTemplate": "CHAN, KEVIN                                                                                             ",
-        "value": "CHAN, KEVIN                                                                                             "
-      },
-      {
-        "value": "SERGEANT"
-      },
-      {
-        "value": "2119    "
-      },
-      {
-        "value": "1/6/2016 12:00:00 AM"
-      },
-      {
-        "value": "119"
-      },
-      {
-        "value": "2"
-      }
-    ]
-  },
-  {
-    "filterKey": "@TAXID",
     "filterRowValue": "938209",
     "columns": [
       {
@@ -136096,6 +136071,31 @@
       },
       {
         "value": "0"
+      }
+    ]
+  },
+  {
+    "filterKey": "@TAXID",
+    "filterRowValue": "960355",
+    "columns": [
+      {
+        "columnTemplate": "CHAN, KEVIN                                                                                             ",
+        "value": "CHAN, KEVIN                                                                                             "
+      },
+      {
+        "value": "SERGEANT"
+      },
+      {
+        "value": "2119    "
+      },
+      {
+        "value": "1/6/2016 12:00:00 AM"
+      },
+      {
+        "value": "119"
+      },
+      {
+        "value": "2"
       }
     ]
   },
@@ -140151,31 +140151,6 @@
   },
   {
     "filterKey": "@TAXID",
-    "filterRowValue": "954635",
-    "columns": [
-      {
-        "columnTemplate": "CHEN, ALEX                                                                                              ",
-        "value": "CHEN, ALEX                                                                                              "
-      },
-      {
-        "value": "LIEUTENANT"
-      },
-      {
-        "value": " "
-      },
-      {
-        "value": "7/9/2013 12:00:00 AM"
-      },
-      {
-        "value": "47"
-      },
-      {
-        "value": "0"
-      }
-    ]
-  },
-  {
-    "filterKey": "@TAXID",
     "filterRowValue": "965980",
     "columns": [
       {
@@ -140196,6 +140171,31 @@
       },
       {
         "value": "12"
+      }
+    ]
+  },
+  {
+    "filterKey": "@TAXID",
+    "filterRowValue": "954635",
+    "columns": [
+      {
+        "columnTemplate": "CHEN, ALEX                                                                                              ",
+        "value": "CHEN, ALEX                                                                                              "
+      },
+      {
+        "value": "LIEUTENANT"
+      },
+      {
+        "value": " "
+      },
+      {
+        "value": "7/9/2013 12:00:00 AM"
+      },
+      {
+        "value": "47"
+      },
+      {
+        "value": "0"
       }
     ]
   },
@@ -176526,31 +176526,6 @@
   },
   {
     "filterKey": "@TAXID",
-    "filterRowValue": "940041",
-    "columns": [
-      {
-        "columnTemplate": "CRUZ, MIGUEL A                                                                                          ",
-        "value": "CRUZ, MIGUEL A                                                                                          "
-      },
-      {
-        "value": "LT DET COMMANDER"
-      },
-      {
-        "value": " "
-      },
-      {
-        "value": "1/9/2006 12:00:00 AM"
-      },
-      {
-        "value": "67"
-      },
-      {
-        "value": "4"
-      }
-    ]
-  },
-  {
-    "filterKey": "@TAXID",
     "filterRowValue": "933724",
     "columns": [
       {
@@ -176571,6 +176546,31 @@
       },
       {
         "value": "19"
+      }
+    ]
+  },
+  {
+    "filterKey": "@TAXID",
+    "filterRowValue": "940041",
+    "columns": [
+      {
+        "columnTemplate": "CRUZ, MIGUEL A                                                                                          ",
+        "value": "CRUZ, MIGUEL A                                                                                          "
+      },
+      {
+        "value": "LT DET COMMANDER"
+      },
+      {
+        "value": " "
+      },
+      {
+        "value": "1/9/2006 12:00:00 AM"
+      },
+      {
+        "value": "67"
+      },
+      {
+        "value": "4"
       }
     ]
   },
@@ -177226,31 +177226,6 @@
   },
   {
     "filterKey": "@TAXID",
-    "filterRowValue": "941603",
-    "columns": [
-      {
-        "columnTemplate": "CRUZ, VICTOR J                                                                                          ",
-        "value": "CRUZ, VICTOR J                                                                                          "
-      },
-      {
-        "value": "POLICE OFFICER"
-      },
-      {
-        "value": "26793   "
-      },
-      {
-        "value": "7/10/2006 12:00:00 AM"
-      },
-      {
-        "value": "63"
-      },
-      {
-        "value": "1"
-      }
-    ]
-  },
-  {
-    "filterKey": "@TAXID",
     "filterRowValue": "957501",
     "columns": [
       {
@@ -177271,6 +177246,31 @@
       },
       {
         "value": "7"
+      }
+    ]
+  },
+  {
+    "filterKey": "@TAXID",
+    "filterRowValue": "941603",
+    "columns": [
+      {
+        "columnTemplate": "CRUZ, VICTOR J                                                                                          ",
+        "value": "CRUZ, VICTOR J                                                                                          "
+      },
+      {
+        "value": "POLICE OFFICER"
+      },
+      {
+        "value": "26793   "
+      },
+      {
+        "value": "7/10/2006 12:00:00 AM"
+      },
+      {
+        "value": "63"
+      },
+      {
+        "value": "1"
       }
     ]
   },
@@ -237401,31 +237401,6 @@
   },
   {
     "filterKey": "@TAXID",
-    "filterRowValue": "941274",
-    "columns": [
-      {
-        "columnTemplate": "ESPINAL, FRANCISCO A                                                                                    ",
-        "value": "ESPINAL, FRANCISCO A                                                                                    "
-      },
-      {
-        "value": "POLICE OFFICER"
-      },
-      {
-        "value": "26832   "
-      },
-      {
-        "value": "7/10/2006 12:00:00 AM"
-      },
-      {
-        "value": "116"
-      },
-      {
-        "value": "2"
-      }
-    ]
-  },
-  {
-    "filterKey": "@TAXID",
     "filterRowValue": "977879",
     "columns": [
       {
@@ -237446,6 +237421,31 @@
       },
       {
         "value": "0"
+      }
+    ]
+  },
+  {
+    "filterKey": "@TAXID",
+    "filterRowValue": "941274",
+    "columns": [
+      {
+        "columnTemplate": "ESPINAL, FRANCISCO A                                                                                    ",
+        "value": "ESPINAL, FRANCISCO A                                                                                    "
+      },
+      {
+        "value": "POLICE OFFICER"
+      },
+      {
+        "value": "26832   "
+      },
+      {
+        "value": "7/10/2006 12:00:00 AM"
+      },
+      {
+        "value": "116"
+      },
+      {
+        "value": "2"
       }
     ]
   },
@@ -279651,31 +279651,6 @@
   },
   {
     "filterKey": "@TAXID",
-    "filterRowValue": "947017",
-    "columns": [
-      {
-        "columnTemplate": "GARCIA, JOSE D                                                                                          ",
-        "value": "GARCIA, JOSE D                                                                                          "
-      },
-      {
-        "value": "DETECTIVE 1ST GRADE"
-      },
-      {
-        "value": "1045    "
-      },
-      {
-        "value": "7/8/2008 12:00:00 AM"
-      },
-      {
-        "value": "348"
-      },
-      {
-        "value": "1"
-      }
-    ]
-  },
-  {
-    "filterKey": "@TAXID",
     "filterRowValue": "961780",
     "columns": [
       {
@@ -279696,6 +279671,31 @@
       },
       {
         "value": "7"
+      }
+    ]
+  },
+  {
+    "filterKey": "@TAXID",
+    "filterRowValue": "947017",
+    "columns": [
+      {
+        "columnTemplate": "GARCIA, JOSE D                                                                                          ",
+        "value": "GARCIA, JOSE D                                                                                          "
+      },
+      {
+        "value": "DETECTIVE 1ST GRADE"
+      },
+      {
+        "value": "1045    "
+      },
+      {
+        "value": "7/8/2008 12:00:00 AM"
+      },
+      {
+        "value": "348"
+      },
+      {
+        "value": "1"
       }
     ]
   },
@@ -300601,31 +300601,6 @@
   },
   {
     "filterKey": "@TAXID",
-    "filterRowValue": "965143",
-    "columns": [
-      {
-        "columnTemplate": "GONZALEZ, ANGEL M                                                                                       ",
-        "value": "GONZALEZ, ANGEL M                                                                                       "
-      },
-      {
-        "value": "SERGEANT"
-      },
-      {
-        "value": "755     "
-      },
-      {
-        "value": "1/10/2018 12:00:00 AM"
-      },
-      {
-        "value": "159"
-      },
-      {
-        "value": "45"
-      }
-    ]
-  },
-  {
-    "filterKey": "@TAXID",
     "filterRowValue": "945774",
     "columns": [
       {
@@ -300646,6 +300621,31 @@
       },
       {
         "value": "5"
+      }
+    ]
+  },
+  {
+    "filterKey": "@TAXID",
+    "filterRowValue": "965143",
+    "columns": [
+      {
+        "columnTemplate": "GONZALEZ, ANGEL M                                                                                       ",
+        "value": "GONZALEZ, ANGEL M                                                                                       "
+      },
+      {
+        "value": "SERGEANT"
+      },
+      {
+        "value": "755     "
+      },
+      {
+        "value": "1/10/2018 12:00:00 AM"
+      },
+      {
+        "value": "159"
+      },
+      {
+        "value": "45"
       }
     ]
   },
@@ -301876,31 +301876,6 @@
   },
   {
     "filterKey": "@TAXID",
-    "filterRowValue": "943747",
-    "columns": [
-      {
-        "columnTemplate": "GONZALEZ, ERIKA                                                                                         ",
-        "value": "GONZALEZ, ERIKA                                                                                         "
-      },
-      {
-        "value": "POLICE OFFICER"
-      },
-      {
-        "value": "26641   "
-      },
-      {
-        "value": "1/10/2007 12:00:00 AM"
-      },
-      {
-        "value": "176"
-      },
-      {
-        "value": "0"
-      }
-    ]
-  },
-  {
-    "filterKey": "@TAXID",
     "filterRowValue": "970554",
     "columns": [
       {
@@ -301921,6 +301896,31 @@
       },
       {
         "value": "1"
+      }
+    ]
+  },
+  {
+    "filterKey": "@TAXID",
+    "filterRowValue": "943747",
+    "columns": [
+      {
+        "columnTemplate": "GONZALEZ, ERIKA                                                                                         ",
+        "value": "GONZALEZ, ERIKA                                                                                         "
+      },
+      {
+        "value": "POLICE OFFICER"
+      },
+      {
+        "value": "26641   "
+      },
+      {
+        "value": "1/10/2007 12:00:00 AM"
+      },
+      {
+        "value": "176"
+      },
+      {
+        "value": "0"
       }
     ]
   },
@@ -319276,31 +319276,6 @@
   },
   {
     "filterKey": "@TAXID",
-    "filterRowValue": "971461",
-    "columns": [
-      {
-        "columnTemplate": "GUTIERREZ, CHRISTIAN                                                                                    ",
-        "value": "GUTIERREZ, CHRISTIAN                                                                                    "
-      },
-      {
-        "value": "POLICE OFFICER"
-      },
-      {
-        "value": "12409   "
-      },
-      {
-        "value": "4/28/2021 12:00:00 AM"
-      },
-      {
-        "value": "48"
-      },
-      {
-        "value": "2"
-      }
-    ]
-  },
-  {
-    "filterKey": "@TAXID",
     "filterRowValue": "980576",
     "columns": [
       {
@@ -319321,6 +319296,31 @@
       },
       {
         "value": "0"
+      }
+    ]
+  },
+  {
+    "filterKey": "@TAXID",
+    "filterRowValue": "971461",
+    "columns": [
+      {
+        "columnTemplate": "GUTIERREZ, CHRISTIAN                                                                                    ",
+        "value": "GUTIERREZ, CHRISTIAN                                                                                    "
+      },
+      {
+        "value": "POLICE OFFICER"
+      },
+      {
+        "value": "12409   "
+      },
+      {
+        "value": "4/28/2021 12:00:00 AM"
+      },
+      {
+        "value": "48"
+      },
+      {
+        "value": "2"
       }
     ]
   },
@@ -339901,31 +339901,6 @@
   },
   {
     "filterKey": "@TAXID",
-    "filterRowValue": "964554",
-    "columns": [
-      {
-        "columnTemplate": "HERNANDEZ, JOSE M                                                                                       ",
-        "value": "HERNANDEZ, JOSE M                                                                                       "
-      },
-      {
-        "value": "POLICE OFFICER"
-      },
-      {
-        "value": "10700   "
-      },
-      {
-        "value": "10/18/2017 12:00:00 AM"
-      },
-      {
-        "value": "87"
-      },
-      {
-        "value": "2"
-      }
-    ]
-  },
-  {
-    "filterKey": "@TAXID",
     "filterRowValue": "987359",
     "columns": [
       {
@@ -339946,6 +339921,31 @@
       },
       {
         "value": "0"
+      }
+    ]
+  },
+  {
+    "filterKey": "@TAXID",
+    "filterRowValue": "964554",
+    "columns": [
+      {
+        "columnTemplate": "HERNANDEZ, JOSE M                                                                                       ",
+        "value": "HERNANDEZ, JOSE M                                                                                       "
+      },
+      {
+        "value": "POLICE OFFICER"
+      },
+      {
+        "value": "10700   "
+      },
+      {
+        "value": "10/18/2017 12:00:00 AM"
+      },
+      {
+        "value": "87"
+      },
+      {
+        "value": "2"
       }
     ]
   },
@@ -350151,31 +350151,6 @@
   },
   {
     "filterKey": "@TAXID",
-    "filterRowValue": "952858",
-    "columns": [
-      {
-        "columnTemplate": "HOM, NICHOLAS                                                                                           ",
-        "value": "HOM, NICHOLAS                                                                                           "
-      },
-      {
-        "value": "SERGEANT"
-      },
-      {
-        "value": "4181    "
-      },
-      {
-        "value": "7/11/2012 12:00:00 AM"
-      },
-      {
-        "value": "81"
-      },
-      {
-        "value": "1"
-      }
-    ]
-  },
-  {
-    "filterKey": "@TAXID",
     "filterRowValue": "951826",
     "columns": [
       {
@@ -350196,6 +350171,31 @@
       },
       {
         "value": "0"
+      }
+    ]
+  },
+  {
+    "filterKey": "@TAXID",
+    "filterRowValue": "952858",
+    "columns": [
+      {
+        "columnTemplate": "HOM, NICHOLAS                                                                                           ",
+        "value": "HOM, NICHOLAS                                                                                           "
+      },
+      {
+        "value": "SERGEANT"
+      },
+      {
+        "value": "4181    "
+      },
+      {
+        "value": "7/11/2012 12:00:00 AM"
+      },
+      {
+        "value": "81"
+      },
+      {
+        "value": "1"
       }
     ]
   },
@@ -358576,31 +358576,6 @@
   },
   {
     "filterKey": "@TAXID",
-    "filterRowValue": "942784",
-    "columns": [
-      {
-        "columnTemplate": "HUSSAIN, MOHAMMED A                                                                                     ",
-        "value": "HUSSAIN, MOHAMMED A                                                                                     "
-      },
-      {
-        "value": "DETECTIVE 1ST GRADE"
-      },
-      {
-        "value": "3546    "
-      },
-      {
-        "value": "7/20/2006 12:00:00 AM"
-      },
-      {
-        "value": "44"
-      },
-      {
-        "value": "0"
-      }
-    ]
-  },
-  {
-    "filterKey": "@TAXID",
     "filterRowValue": "961826",
     "columns": [
       {
@@ -358621,6 +358596,31 @@
       },
       {
         "value": "7"
+      }
+    ]
+  },
+  {
+    "filterKey": "@TAXID",
+    "filterRowValue": "942784",
+    "columns": [
+      {
+        "columnTemplate": "HUSSAIN, MOHAMMED A                                                                                     ",
+        "value": "HUSSAIN, MOHAMMED A                                                                                     "
+      },
+      {
+        "value": "DETECTIVE 1ST GRADE"
+      },
+      {
+        "value": "3546    "
+      },
+      {
+        "value": "7/20/2006 12:00:00 AM"
+      },
+      {
+        "value": "44"
+      },
+      {
+        "value": "0"
       }
     ]
   },
@@ -366201,31 +366201,6 @@
   },
   {
     "filterKey": "@TAXID",
-    "filterRowValue": "962496",
-    "columns": [
-      {
-        "columnTemplate": "ISLAM, MD S                                                                                             ",
-        "value": "ISLAM, MD S                                                                                             "
-      },
-      {
-        "value": "SERGEANT"
-      },
-      {
-        "value": "2909    "
-      },
-      {
-        "value": "10/11/2016 12:00:00 AM"
-      },
-      {
-        "value": "39"
-      },
-      {
-        "value": "0"
-      }
-    ]
-  },
-  {
-    "filterKey": "@TAXID",
     "filterRowValue": "977197",
     "columns": [
       {
@@ -366321,6 +366296,31 @@
       },
       {
         "value": "3"
+      }
+    ]
+  },
+  {
+    "filterKey": "@TAXID",
+    "filterRowValue": "962496",
+    "columns": [
+      {
+        "columnTemplate": "ISLAM, MD S                                                                                             ",
+        "value": "ISLAM, MD S                                                                                             "
+      },
+      {
+        "value": "SERGEANT"
+      },
+      {
+        "value": "2909    "
+      },
+      {
+        "value": "10/11/2016 12:00:00 AM"
+      },
+      {
+        "value": "39"
+      },
+      {
+        "value": "0"
       }
     ]
   },
@@ -389601,31 +389601,6 @@
   },
   {
     "filterKey": "@TAXID",
-    "filterRowValue": "962511",
-    "columns": [
-      {
-        "columnTemplate": "KABIR, HUMAYUN                                                                                          ",
-        "value": "KABIR, HUMAYUN                                                                                          "
-      },
-      {
-        "value": "POLICE OFFICER"
-      },
-      {
-        "value": "19792   "
-      },
-      {
-        "value": "10/11/2016 12:00:00 AM"
-      },
-      {
-        "value": "26"
-      },
-      {
-        "value": "0"
-      }
-    ]
-  },
-  {
-    "filterKey": "@TAXID",
     "filterRowValue": "946690",
     "columns": [
       {
@@ -389646,6 +389621,31 @@
       },
       {
         "value": "12"
+      }
+    ]
+  },
+  {
+    "filterKey": "@TAXID",
+    "filterRowValue": "962511",
+    "columns": [
+      {
+        "columnTemplate": "KABIR, HUMAYUN                                                                                          ",
+        "value": "KABIR, HUMAYUN                                                                                          "
+      },
+      {
+        "value": "POLICE OFFICER"
+      },
+      {
+        "value": "19792   "
+      },
+      {
+        "value": "10/11/2016 12:00:00 AM"
+      },
+      {
+        "value": "26"
+      },
+      {
+        "value": "0"
       }
     ]
   },
@@ -397426,31 +397426,6 @@
   },
   {
     "filterKey": "@TAXID",
-    "filterRowValue": "947128",
-    "columns": [
-      {
-        "columnTemplate": "KELLY, WILLIAM J                                                                                        ",
-        "value": "KELLY, WILLIAM J                                                                                        "
-      },
-      {
-        "value": "SERGEANT"
-      },
-      {
-        "value": "3073    "
-      },
-      {
-        "value": "7/8/2008 12:00:00 AM"
-      },
-      {
-        "value": "81"
-      },
-      {
-        "value": "0"
-      }
-    ]
-  },
-  {
-    "filterKey": "@TAXID",
     "filterRowValue": "936855",
     "columns": [
       {
@@ -397471,6 +397446,31 @@
       },
       {
         "value": "2"
+      }
+    ]
+  },
+  {
+    "filterKey": "@TAXID",
+    "filterRowValue": "947128",
+    "columns": [
+      {
+        "columnTemplate": "KELLY, WILLIAM J                                                                                        ",
+        "value": "KELLY, WILLIAM J                                                                                        "
+      },
+      {
+        "value": "SERGEANT"
+      },
+      {
+        "value": "3073    "
+      },
+      {
+        "value": "7/8/2008 12:00:00 AM"
+      },
+      {
+        "value": "81"
+      },
+      {
+        "value": "0"
       }
     ]
   },
@@ -400501,31 +400501,6 @@
   },
   {
     "filterKey": "@TAXID",
-    "filterRowValue": "961858",
-    "columns": [
-      {
-        "columnTemplate": "KHAN, FAWAD                                                                                             ",
-        "value": "KHAN, FAWAD                                                                                             "
-      },
-      {
-        "value": "POLICE OFFICER"
-      },
-      {
-        "value": "15625   "
-      },
-      {
-        "value": "7/13/2016 12:00:00 AM"
-      },
-      {
-        "value": "81"
-      },
-      {
-        "value": "4"
-      }
-    ]
-  },
-  {
-    "filterKey": "@TAXID",
     "filterRowValue": "983389",
     "columns": [
       {
@@ -400546,6 +400521,31 @@
       },
       {
         "value": "0"
+      }
+    ]
+  },
+  {
+    "filterKey": "@TAXID",
+    "filterRowValue": "961858",
+    "columns": [
+      {
+        "columnTemplate": "KHAN, FAWAD                                                                                             ",
+        "value": "KHAN, FAWAD                                                                                             "
+      },
+      {
+        "value": "POLICE OFFICER"
+      },
+      {
+        "value": "15625   "
+      },
+      {
+        "value": "7/13/2016 12:00:00 AM"
+      },
+      {
+        "value": "81"
+      },
+      {
+        "value": "4"
       }
     ]
   },
@@ -403801,31 +403801,6 @@
   },
   {
     "filterKey": "@TAXID",
-    "filterRowValue": "966136",
-    "columns": [
-      {
-        "columnTemplate": "KIM, DAVID                                                                                              ",
-        "value": "KIM, DAVID                                                                                              "
-      },
-      {
-        "value": "POLICE OFFICER"
-      },
-      {
-        "value": "9742    "
-      },
-      {
-        "value": "7/2/2018 12:00:00 AM"
-      },
-      {
-        "value": "140"
-      },
-      {
-        "value": "4"
-      }
-    ]
-  },
-  {
-    "filterKey": "@TAXID",
     "filterRowValue": "958760",
     "columns": [
       {
@@ -403846,6 +403821,31 @@
       },
       {
         "value": "2"
+      }
+    ]
+  },
+  {
+    "filterKey": "@TAXID",
+    "filterRowValue": "966136",
+    "columns": [
+      {
+        "columnTemplate": "KIM, DAVID                                                                                              ",
+        "value": "KIM, DAVID                                                                                              "
+      },
+      {
+        "value": "POLICE OFFICER"
+      },
+      {
+        "value": "9742    "
+      },
+      {
+        "value": "7/2/2018 12:00:00 AM"
+      },
+      {
+        "value": "140"
+      },
+      {
+        "value": "4"
       }
     ]
   },
@@ -428701,31 +428701,6 @@
   },
   {
     "filterKey": "@TAXID",
-    "filterRowValue": "951905",
-    "columns": [
-      {
-        "columnTemplate": "LEE, DAVID                                                                                              ",
-        "value": "LEE, DAVID                                                                                              "
-      },
-      {
-        "value": "SERGEANT"
-      },
-      {
-        "value": "4204    "
-      },
-      {
-        "value": "1/9/2012 12:00:00 AM"
-      },
-      {
-        "value": "183"
-      },
-      {
-        "value": "1"
-      }
-    ]
-  },
-  {
-    "filterKey": "@TAXID",
     "filterRowValue": "969893",
     "columns": [
       {
@@ -428768,6 +428743,31 @@
       },
       {
         "value": "25"
+      },
+      {
+        "value": "1"
+      }
+    ]
+  },
+  {
+    "filterKey": "@TAXID",
+    "filterRowValue": "951905",
+    "columns": [
+      {
+        "columnTemplate": "LEE, DAVID                                                                                              ",
+        "value": "LEE, DAVID                                                                                              "
+      },
+      {
+        "value": "SERGEANT"
+      },
+      {
+        "value": "4204    "
+      },
+      {
+        "value": "1/9/2012 12:00:00 AM"
+      },
+      {
+        "value": "183"
       },
       {
         "value": "1"
@@ -462001,31 +462001,6 @@
   },
   {
     "filterKey": "@TAXID",
-    "filterRowValue": "950802",
-    "columns": [
-      {
-        "columnTemplate": "MAHER, PATRICK J                                                                                        ",
-        "value": "MAHER, PATRICK J                                                                                        "
-      },
-      {
-        "value": "LIEUTENANT"
-      },
-      {
-        "value": " "
-      },
-      {
-        "value": "7/6/2011 12:00:00 AM"
-      },
-      {
-        "value": "92"
-      },
-      {
-        "value": "6"
-      }
-    ]
-  },
-  {
-    "filterKey": "@TAXID",
     "filterRowValue": "955114",
     "columns": [
       {
@@ -462046,6 +462021,31 @@
       },
       {
         "value": "0"
+      }
+    ]
+  },
+  {
+    "filterKey": "@TAXID",
+    "filterRowValue": "950802",
+    "columns": [
+      {
+        "columnTemplate": "MAHER, PATRICK J                                                                                        ",
+        "value": "MAHER, PATRICK J                                                                                        "
+      },
+      {
+        "value": "LIEUTENANT"
+      },
+      {
+        "value": " "
+      },
+      {
+        "value": "7/6/2011 12:00:00 AM"
+      },
+      {
+        "value": "92"
+      },
+      {
+        "value": "6"
       }
     ]
   },
@@ -466751,31 +466751,6 @@
   },
   {
     "filterKey": "@TAXID",
-    "filterRowValue": "901894",
-    "columns": [
-      {
-        "columnTemplate": "MALONEY, THOMAS J                                                                                       ",
-        "value": "MALONEY, THOMAS J                                                                                       "
-      },
-      {
-        "value": "CAPTAIN"
-      },
-      {
-        "value": " "
-      },
-      {
-        "value": "6/30/1992 12:00:00 AM"
-      },
-      {
-        "value": "1"
-      },
-      {
-        "value": "8"
-      }
-    ]
-  },
-  {
-    "filterKey": "@TAXID",
     "filterRowValue": "955121",
     "columns": [
       {
@@ -466796,6 +466771,31 @@
       },
       {
         "value": "0"
+      }
+    ]
+  },
+  {
+    "filterKey": "@TAXID",
+    "filterRowValue": "901894",
+    "columns": [
+      {
+        "columnTemplate": "MALONEY, THOMAS J                                                                                       ",
+        "value": "MALONEY, THOMAS J                                                                                       "
+      },
+      {
+        "value": "CAPTAIN"
+      },
+      {
+        "value": " "
+      },
+      {
+        "value": "6/30/1992 12:00:00 AM"
+      },
+      {
+        "value": "1"
+      },
+      {
+        "value": "8"
       }
     ]
   },
@@ -478451,31 +478451,6 @@
   },
   {
     "filterKey": "@TAXID",
-    "filterRowValue": "942131",
-    "columns": [
-      {
-        "columnTemplate": "MARTINEZ, CARLOS J                                                                                      ",
-        "value": "MARTINEZ, CARLOS J                                                                                      "
-      },
-      {
-        "value": "LIEUTENANT"
-      },
-      {
-        "value": " "
-      },
-      {
-        "value": "7/10/2006 12:00:00 AM"
-      },
-      {
-        "value": "203"
-      },
-      {
-        "value": "35"
-      }
-    ]
-  },
-  {
-    "filterKey": "@TAXID",
     "filterRowValue": "938947",
     "columns": [
       {
@@ -478496,6 +478471,31 @@
       },
       {
         "value": "0"
+      }
+    ]
+  },
+  {
+    "filterKey": "@TAXID",
+    "filterRowValue": "942131",
+    "columns": [
+      {
+        "columnTemplate": "MARTINEZ, CARLOS J                                                                                      ",
+        "value": "MARTINEZ, CARLOS J                                                                                      "
+      },
+      {
+        "value": "LIEUTENANT"
+      },
+      {
+        "value": " "
+      },
+      {
+        "value": "7/10/2006 12:00:00 AM"
+      },
+      {
+        "value": "203"
+      },
+      {
+        "value": "35"
       }
     ]
   },
@@ -479176,31 +479176,6 @@
   },
   {
     "filterKey": "@TAXID",
-    "filterRowValue": "937034",
-    "columns": [
-      {
-        "columnTemplate": "MARTINEZ, EDWIN                                                                                         ",
-        "value": "MARTINEZ, EDWIN                                                                                         "
-      },
-      {
-        "value": "DETECTIVE SPECIALIST"
-      },
-      {
-        "value": "3531    "
-      },
-      {
-        "value": "1/10/2005 12:00:00 AM"
-      },
-      {
-        "value": "173"
-      },
-      {
-        "value": "6"
-      }
-    ]
-  },
-  {
-    "filterKey": "@TAXID",
     "filterRowValue": "960887",
     "columns": [
       {
@@ -479221,6 +479196,31 @@
       },
       {
         "value": "3"
+      }
+    ]
+  },
+  {
+    "filterKey": "@TAXID",
+    "filterRowValue": "937034",
+    "columns": [
+      {
+        "columnTemplate": "MARTINEZ, EDWIN                                                                                         ",
+        "value": "MARTINEZ, EDWIN                                                                                         "
+      },
+      {
+        "value": "DETECTIVE SPECIALIST"
+      },
+      {
+        "value": "3531    "
+      },
+      {
+        "value": "1/10/2005 12:00:00 AM"
+      },
+      {
+        "value": "173"
+      },
+      {
+        "value": "6"
       }
     ]
   },
@@ -493101,31 +493101,6 @@
   },
   {
     "filterKey": "@TAXID",
-    "filterRowValue": "950855",
-    "columns": [
-      {
-        "columnTemplate": "MCCARTHY, MICHAEL J                                                                                     ",
-        "value": "MCCARTHY, MICHAEL J                                                                                     "
-      },
-      {
-        "value": "DETECTIVE 3RD GRADE"
-      },
-      {
-        "value": "6817    "
-      },
-      {
-        "value": "7/6/2011 12:00:00 AM"
-      },
-      {
-        "value": "219"
-      },
-      {
-        "value": "33"
-      }
-    ]
-  },
-  {
-    "filterKey": "@TAXID",
     "filterRowValue": "975650",
     "columns": [
       {
@@ -493146,6 +493121,31 @@
       },
       {
         "value": "0"
+      }
+    ]
+  },
+  {
+    "filterKey": "@TAXID",
+    "filterRowValue": "950855",
+    "columns": [
+      {
+        "columnTemplate": "MCCARTHY, MICHAEL J                                                                                     ",
+        "value": "MCCARTHY, MICHAEL J                                                                                     "
+      },
+      {
+        "value": "DETECTIVE 3RD GRADE"
+      },
+      {
+        "value": "6817    "
+      },
+      {
+        "value": "7/6/2011 12:00:00 AM"
+      },
+      {
+        "value": "219"
+      },
+      {
+        "value": "33"
       }
     ]
   },
@@ -519176,31 +519176,6 @@
   },
   {
     "filterKey": "@TAXID",
-    "filterRowValue": "965797",
-    "columns": [
-      {
-        "columnTemplate": "MIRANDA, ANTHONY                                                                                        ",
-        "value": "MIRANDA, ANTHONY                                                                                        "
-      },
-      {
-        "value": "POLICE OFFICER"
-      },
-      {
-        "value": "2240    "
-      },
-      {
-        "value": "4/25/2018 12:00:00 AM"
-      },
-      {
-        "value": "90"
-      },
-      {
-        "value": "1"
-      }
-    ]
-  },
-  {
-    "filterKey": "@TAXID",
     "filterRowValue": "971567",
     "columns": [
       {
@@ -519221,6 +519196,31 @@
       },
       {
         "value": "0"
+      }
+    ]
+  },
+  {
+    "filterKey": "@TAXID",
+    "filterRowValue": "965797",
+    "columns": [
+      {
+        "columnTemplate": "MIRANDA, ANTHONY                                                                                        ",
+        "value": "MIRANDA, ANTHONY                                                                                        "
+      },
+      {
+        "value": "POLICE OFFICER"
+      },
+      {
+        "value": "2240    "
+      },
+      {
+        "value": "4/25/2018 12:00:00 AM"
+      },
+      {
+        "value": "90"
+      },
+      {
+        "value": "1"
       }
     ]
   },
@@ -554801,31 +554801,6 @@
   },
   {
     "filterKey": "@TAXID",
-    "filterRowValue": "946059",
-    "columns": [
-      {
-        "columnTemplate": "NIEVES, EDWIN                                                                                           ",
-        "value": "NIEVES, EDWIN                                                                                           "
-      },
-      {
-        "value": "POLICE OFFICER"
-      },
-      {
-        "value": "21117   "
-      },
-      {
-        "value": "1/7/2008 12:00:00 AM"
-      },
-      {
-        "value": "172"
-      },
-      {
-        "value": "0"
-      }
-    ]
-  },
-  {
-    "filterKey": "@TAXID",
     "filterRowValue": "966738",
     "columns": [
       {
@@ -554846,6 +554821,31 @@
       },
       {
         "value": "5"
+      }
+    ]
+  },
+  {
+    "filterKey": "@TAXID",
+    "filterRowValue": "946059",
+    "columns": [
+      {
+        "columnTemplate": "NIEVES, EDWIN                                                                                           ",
+        "value": "NIEVES, EDWIN                                                                                           "
+      },
+      {
+        "value": "POLICE OFFICER"
+      },
+      {
+        "value": "21117   "
+      },
+      {
+        "value": "1/7/2008 12:00:00 AM"
+      },
+      {
+        "value": "172"
+      },
+      {
+        "value": "0"
       }
     ]
   },
@@ -555026,31 +555026,6 @@
   },
   {
     "filterKey": "@TAXID",
-    "filterRowValue": "949397",
-    "columns": [
-      {
-        "columnTemplate": "NIEVES, OSCAR                                                                                           ",
-        "value": "NIEVES, OSCAR                                                                                           "
-      },
-      {
-        "value": "DETECTIVE SPECIALIST"
-      },
-      {
-        "value": "5555    "
-      },
-      {
-        "value": "7/6/2010 12:00:00 AM"
-      },
-      {
-        "value": "70"
-      },
-      {
-        "value": "2"
-      }
-    ]
-  },
-  {
-    "filterKey": "@TAXID",
     "filterRowValue": "950953",
     "columns": [
       {
@@ -555071,6 +555046,31 @@
       },
       {
         "value": "7"
+      }
+    ]
+  },
+  {
+    "filterKey": "@TAXID",
+    "filterRowValue": "949397",
+    "columns": [
+      {
+        "columnTemplate": "NIEVES, OSCAR                                                                                           ",
+        "value": "NIEVES, OSCAR                                                                                           "
+      },
+      {
+        "value": "DETECTIVE SPECIALIST"
+      },
+      {
+        "value": "5555    "
+      },
+      {
+        "value": "7/6/2010 12:00:00 AM"
+      },
+      {
+        "value": "70"
+      },
+      {
+        "value": "2"
       }
     ]
   },
@@ -563276,31 +563276,6 @@
   },
   {
     "filterKey": "@TAXID",
-    "filterRowValue": "949410",
-    "columns": [
-      {
-        "columnTemplate": "OCONNOR, CHRISTOPHER J                                                                                  ",
-        "value": "OCONNOR, CHRISTOPHER J                                                                                  "
-      },
-      {
-        "value": "DETECTIVE 3RD GRADE"
-      },
-      {
-        "value": "1491    "
-      },
-      {
-        "value": "7/6/2010 12:00:00 AM"
-      },
-      {
-        "value": "354"
-      },
-      {
-        "value": "2"
-      }
-    ]
-  },
-  {
-    "filterKey": "@TAXID",
     "filterRowValue": "942284",
     "columns": [
       {
@@ -563321,6 +563296,31 @@
       },
       {
         "value": "1"
+      }
+    ]
+  },
+  {
+    "filterKey": "@TAXID",
+    "filterRowValue": "949410",
+    "columns": [
+      {
+        "columnTemplate": "OCONNOR, CHRISTOPHER J                                                                                  ",
+        "value": "OCONNOR, CHRISTOPHER J                                                                                  "
+      },
+      {
+        "value": "DETECTIVE 3RD GRADE"
+      },
+      {
+        "value": "1491    "
+      },
+      {
+        "value": "7/6/2010 12:00:00 AM"
+      },
+      {
+        "value": "354"
+      },
+      {
+        "value": "2"
       }
     ]
   },
@@ -579101,31 +579101,6 @@
   },
   {
     "filterKey": "@TAXID",
-    "filterRowValue": "942311",
-    "columns": [
-      {
-        "columnTemplate": "PADILLA, KEVIN                                                                                          ",
-        "value": "PADILLA, KEVIN                                                                                          "
-      },
-      {
-        "value": "POLICE OFFICER"
-      },
-      {
-        "value": "16177   "
-      },
-      {
-        "value": "7/10/2006 12:00:00 AM"
-      },
-      {
-        "value": "130"
-      },
-      {
-        "value": "2"
-      }
-    ]
-  },
-  {
-    "filterKey": "@TAXID",
     "filterRowValue": "959868",
     "columns": [
       {
@@ -579146,6 +579121,31 @@
       },
       {
         "value": "52"
+      }
+    ]
+  },
+  {
+    "filterKey": "@TAXID",
+    "filterRowValue": "942311",
+    "columns": [
+      {
+        "columnTemplate": "PADILLA, KEVIN                                                                                          ",
+        "value": "PADILLA, KEVIN                                                                                          "
+      },
+      {
+        "value": "POLICE OFFICER"
+      },
+      {
+        "value": "16177   "
+      },
+      {
+        "value": "7/10/2006 12:00:00 AM"
+      },
+      {
+        "value": "130"
+      },
+      {
+        "value": "2"
       }
     ]
   },
@@ -598601,31 +598601,6 @@
   },
   {
     "filterKey": "@TAXID",
-    "filterRowValue": "940564",
-    "columns": [
-      {
-        "columnTemplate": "PEREZ, DAVID                                                                                            ",
-        "value": "PEREZ, DAVID                                                                                            "
-      },
-      {
-        "value": "POLICE OFFICER"
-      },
-      {
-        "value": "18864   "
-      },
-      {
-        "value": "1/9/2006 12:00:00 AM"
-      },
-      {
-        "value": "296"
-      },
-      {
-        "value": "3"
-      }
-    ]
-  },
-  {
-    "filterKey": "@TAXID",
     "filterRowValue": "949900",
     "columns": [
       {
@@ -598646,6 +598621,31 @@
       },
       {
         "value": "7"
+      }
+    ]
+  },
+  {
+    "filterKey": "@TAXID",
+    "filterRowValue": "940564",
+    "columns": [
+      {
+        "columnTemplate": "PEREZ, DAVID                                                                                            ",
+        "value": "PEREZ, DAVID                                                                                            "
+      },
+      {
+        "value": "POLICE OFFICER"
+      },
+      {
+        "value": "18864   "
+      },
+      {
+        "value": "1/9/2006 12:00:00 AM"
+      },
+      {
+        "value": "296"
+      },
+      {
+        "value": "3"
       }
     ]
   },
@@ -600176,31 +600176,6 @@
   },
   {
     "filterKey": "@TAXID",
-    "filterRowValue": "953238",
-    "columns": [
-      {
-        "columnTemplate": "PEREZ, JORDAN E                                                                                         ",
-        "value": "PEREZ, JORDAN E                                                                                         "
-      },
-      {
-        "value": "POLICE OFFICER"
-      },
-      {
-        "value": "12738   "
-      },
-      {
-        "value": "7/11/2012 12:00:00 AM"
-      },
-      {
-        "value": "86"
-      },
-      {
-        "value": "0"
-      }
-    ]
-  },
-  {
-    "filterKey": "@TAXID",
     "filterRowValue": "977636",
     "columns": [
       {
@@ -600218,6 +600193,31 @@
       },
       {
         "value": "41"
+      },
+      {
+        "value": "0"
+      }
+    ]
+  },
+  {
+    "filterKey": "@TAXID",
+    "filterRowValue": "953238",
+    "columns": [
+      {
+        "columnTemplate": "PEREZ, JORDAN E                                                                                         ",
+        "value": "PEREZ, JORDAN E                                                                                         "
+      },
+      {
+        "value": "POLICE OFFICER"
+      },
+      {
+        "value": "12738   "
+      },
+      {
+        "value": "7/11/2012 12:00:00 AM"
+      },
+      {
+        "value": "86"
       },
       {
         "value": "0"
@@ -652201,31 +652201,6 @@
   },
   {
     "filterKey": "@TAXID",
-    "filterRowValue": "965838",
-    "columns": [
-      {
-        "columnTemplate": "REYNOSO, JOSE                                                                                           ",
-        "value": "REYNOSO, JOSE                                                                                           "
-      },
-      {
-        "value": "POLICE OFFICER"
-      },
-      {
-        "value": "1417    "
-      },
-      {
-        "value": "4/25/2018 12:00:00 AM"
-      },
-      {
-        "value": "25"
-      },
-      {
-        "value": "0"
-      }
-    ]
-  },
-  {
-    "filterKey": "@TAXID",
     "filterRowValue": "978160",
     "columns": [
       {
@@ -652243,6 +652218,31 @@
       },
       {
         "value": "92"
+      },
+      {
+        "value": "0"
+      }
+    ]
+  },
+  {
+    "filterKey": "@TAXID",
+    "filterRowValue": "965838",
+    "columns": [
+      {
+        "columnTemplate": "REYNOSO, JOSE                                                                                           ",
+        "value": "REYNOSO, JOSE                                                                                           "
+      },
+      {
+        "value": "POLICE OFFICER"
+      },
+      {
+        "value": "1417    "
+      },
+      {
+        "value": "4/25/2018 12:00:00 AM"
+      },
+      {
+        "value": "25"
       },
       {
         "value": "0"
@@ -660701,31 +660701,6 @@
   },
   {
     "filterKey": "@TAXID",
-    "filterRowValue": "941752",
-    "columns": [
-      {
-        "columnTemplate": "RIVERA, MIGUEL A                                                                                        ",
-        "value": "RIVERA, MIGUEL A                                                                                        "
-      },
-      {
-        "value": "DETECTIVE SPECIALIST"
-      },
-      {
-        "value": "3816    "
-      },
-      {
-        "value": "7/20/2006 12:00:00 AM"
-      },
-      {
-        "value": "182"
-      },
-      {
-        "value": "5"
-      }
-    ]
-  },
-  {
-    "filterKey": "@TAXID",
     "filterRowValue": "986850",
     "columns": [
       {
@@ -660746,6 +660721,31 @@
       },
       {
         "value": "0"
+      }
+    ]
+  },
+  {
+    "filterKey": "@TAXID",
+    "filterRowValue": "941752",
+    "columns": [
+      {
+        "columnTemplate": "RIVERA, MIGUEL A                                                                                        ",
+        "value": "RIVERA, MIGUEL A                                                                                        "
+      },
+      {
+        "value": "DETECTIVE SPECIALIST"
+      },
+      {
+        "value": "3816    "
+      },
+      {
+        "value": "7/20/2006 12:00:00 AM"
+      },
+      {
+        "value": "182"
+      },
+      {
+        "value": "5"
       }
     ]
   },
@@ -670876,31 +670876,6 @@
   },
   {
     "filterKey": "@TAXID",
-    "filterRowValue": "947421",
-    "columns": [
-      {
-        "columnTemplate": "RODRIGUEZ, LUIS A                                                                                       ",
-        "value": "RODRIGUEZ, LUIS A                                                                                       "
-      },
-      {
-        "value": "POLICE OFFICER"
-      },
-      {
-        "value": "27492   "
-      },
-      {
-        "value": "7/8/2008 12:00:00 AM"
-      },
-      {
-        "value": "229"
-      },
-      {
-        "value": "5"
-      }
-    ]
-  },
-  {
-    "filterKey": "@TAXID",
     "filterRowValue": "956213",
     "columns": [
       {
@@ -670921,6 +670896,31 @@
       },
       {
         "value": "0"
+      }
+    ]
+  },
+  {
+    "filterKey": "@TAXID",
+    "filterRowValue": "947421",
+    "columns": [
+      {
+        "columnTemplate": "RODRIGUEZ, LUIS A                                                                                       ",
+        "value": "RODRIGUEZ, LUIS A                                                                                       "
+      },
+      {
+        "value": "POLICE OFFICER"
+      },
+      {
+        "value": "27492   "
+      },
+      {
+        "value": "7/8/2008 12:00:00 AM"
+      },
+      {
+        "value": "229"
+      },
+      {
+        "value": "5"
       }
     ]
   },
@@ -671526,31 +671526,6 @@
   },
   {
     "filterKey": "@TAXID",
-    "filterRowValue": "973725",
-    "columns": [
-      {
-        "columnTemplate": "RODRIGUEZ, MICHAEL                                                                                      ",
-        "value": "RODRIGUEZ, MICHAEL                                                                                      "
-      },
-      {
-        "value": "POLICE OFFICER"
-      },
-      {
-        "value": "31215   "
-      },
-      {
-        "value": "12/29/2021 12:00:00 AM"
-      },
-      {
-        "value": "250"
-      },
-      {
-        "value": "4"
-      }
-    ]
-  },
-  {
-    "filterKey": "@TAXID",
     "filterRowValue": "972918",
     "columns": [
       {
@@ -671571,6 +671546,31 @@
       },
       {
         "value": "7"
+      }
+    ]
+  },
+  {
+    "filterKey": "@TAXID",
+    "filterRowValue": "973725",
+    "columns": [
+      {
+        "columnTemplate": "RODRIGUEZ, MICHAEL                                                                                      ",
+        "value": "RODRIGUEZ, MICHAEL                                                                                      "
+      },
+      {
+        "value": "POLICE OFFICER"
+      },
+      {
+        "value": "31215   "
+      },
+      {
+        "value": "12/29/2021 12:00:00 AM"
+      },
+      {
+        "value": "250"
+      },
+      {
+        "value": "4"
       }
     ]
   },
@@ -672126,31 +672126,6 @@
   },
   {
     "filterKey": "@TAXID",
-    "filterRowValue": "940661",
-    "columns": [
-      {
-        "columnTemplate": "RODRIGUEZ, RAFAEL                                                                                       ",
-        "value": "RODRIGUEZ, RAFAEL                                                                                       "
-      },
-      {
-        "value": "SERGEANT"
-      },
-      {
-        "value": "3275    "
-      },
-      {
-        "value": "1/9/2006 12:00:00 AM"
-      },
-      {
-        "value": "119"
-      },
-      {
-        "value": "10"
-      }
-    ]
-  },
-  {
-    "filterKey": "@TAXID",
     "filterRowValue": "973727",
     "columns": [
       {
@@ -672171,6 +672146,31 @@
       },
       {
         "value": "0"
+      }
+    ]
+  },
+  {
+    "filterKey": "@TAXID",
+    "filterRowValue": "940661",
+    "columns": [
+      {
+        "columnTemplate": "RODRIGUEZ, RAFAEL                                                                                       ",
+        "value": "RODRIGUEZ, RAFAEL                                                                                       "
+      },
+      {
+        "value": "SERGEANT"
+      },
+      {
+        "value": "3275    "
+      },
+      {
+        "value": "1/9/2006 12:00:00 AM"
+      },
+      {
+        "value": "119"
+      },
+      {
+        "value": "10"
       }
     ]
   },
@@ -672951,31 +672951,6 @@
   },
   {
     "filterKey": "@TAXID",
-    "filterRowValue": "965476",
-    "columns": [
-      {
-        "columnTemplate": "RODRIGUEZ, STEVEN                                                                                       ",
-        "value": "RODRIGUEZ, STEVEN                                                                                       "
-      },
-      {
-        "value": "POLICE OFFICER"
-      },
-      {
-        "value": "26663   "
-      },
-      {
-        "value": "1/10/2018 12:00:00 AM"
-      },
-      {
-        "value": "169"
-      },
-      {
-        "value": "11"
-      }
-    ]
-  },
-  {
-    "filterKey": "@TAXID",
     "filterRowValue": "972916",
     "columns": [
       {
@@ -673021,6 +672996,31 @@
       },
       {
         "value": "16"
+      }
+    ]
+  },
+  {
+    "filterKey": "@TAXID",
+    "filterRowValue": "965476",
+    "columns": [
+      {
+        "columnTemplate": "RODRIGUEZ, STEVEN                                                                                       ",
+        "value": "RODRIGUEZ, STEVEN                                                                                       "
+      },
+      {
+        "value": "POLICE OFFICER"
+      },
+      {
+        "value": "26663   "
+      },
+      {
+        "value": "1/10/2018 12:00:00 AM"
+      },
+      {
+        "value": "169"
+      },
+      {
+        "value": "11"
       }
     ]
   },
@@ -738251,31 +738251,6 @@
   },
   {
     "filterKey": "@TAXID",
-    "filterRowValue": "946260",
-    "columns": [
-      {
-        "columnTemplate": "SINGH, STEVEN R                                                                                         ",
-        "value": "SINGH, STEVEN R                                                                                         "
-      },
-      {
-        "value": "SERGEANT"
-      },
-      {
-        "value": "4422    "
-      },
-      {
-        "value": "1/7/2008 12:00:00 AM"
-      },
-      {
-        "value": "188"
-      },
-      {
-        "value": "15"
-      }
-    ]
-  },
-  {
-    "filterKey": "@TAXID",
     "filterRowValue": "986938",
     "columns": [
       {
@@ -738296,6 +738271,31 @@
       },
       {
         "value": "0"
+      }
+    ]
+  },
+  {
+    "filterKey": "@TAXID",
+    "filterRowValue": "946260",
+    "columns": [
+      {
+        "columnTemplate": "SINGH, STEVEN R                                                                                         ",
+        "value": "SINGH, STEVEN R                                                                                         "
+      },
+      {
+        "value": "SERGEANT"
+      },
+      {
+        "value": "4422    "
+      },
+      {
+        "value": "1/7/2008 12:00:00 AM"
+      },
+      {
+        "value": "188"
+      },
+      {
+        "value": "15"
       }
     ]
   },
